@@ -1,4 +1,4 @@
-import"./auth-shared-Bn0EZP2f.js";import"./contracts-C5-AyxBQ.js";async function a(){const t=document.getElementById("app");if(t){document.title="PACOM Station",t.innerHTML=`
+import"./auth-shared-VhIx45Gq.js";import"./contracts-C5-AyxBQ.js";async function a(){const t=document.getElementById("app");if(t){document.title="PACOM Station",t.innerHTML=`
       <div class="pacom-shell" style="align-items:center; justify-content:center; padding:24px;">
         <div class="dep-empty-card" style="max-width:500px; width:100%; text-align:left; align-items:flex-start; gap:14px;">
           <span class="pacom-badge pacom-badge--accent">服务端连接配置</span>
