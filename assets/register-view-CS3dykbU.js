@@ -1210,12 +1210,12 @@ import{P as Bl,j as Ki,R as ho,k as Wr,n as qn,e as oo,h as Zr,B as ta,l as Gr,M
       <header class="dep-modal-head"><div><h3 class="dep-modal-title">${n}</h3>
         ${t?`<p class="reg-org">所属机构　${o(t)}</p>`:""}</div>
         <button type="button" class="pacom-drawer-close" data-close-modals aria-label="关闭">${qe("x",16)}</button></header>
-      <div class="dep-modal-body"><div class="reg-fields">
+      <div class="dep-modal-body reg-project-body"><div class="reg-fields">
         <div class="dep-modal-error" role="alert" data-object-error>${o(e.saveError||a?.error||"")}</div>
-        <div><label for="reg-name">项目名称</label><input class="pacom-input" name="pName" id="reg-name" required autofocus autocomplete="off"
+        <div class="reg-project-name"><label for="reg-name">项目名称</label><input class="pacom-input" name="pName" id="reg-name" required autofocus autocomplete="off"
           value="${o(e.name)}" aria-describedby="reg-name-error"><p id="reg-name-error" class="reg-error" hidden>请输入项目名称。</p></div>
         ${a?.profileOnly?"<fieldset hidden disabled>":""}
-        <div><label for="reg-type">项目类型</label><select id="reg-type" name="pType" class="pacom-select">${yo(ld,e.projectType,"选择主要用途")}</select></div>
+        <div class="reg-project-type"><label for="reg-type">项目类型</label><select id="reg-type" name="pType" class="pacom-select">${yo(ld,e.projectType,"选择主要用途")}</select></div>
         <div role="group" aria-labelledby="reg-region-label"><span id="reg-region-label" class="reg-label">项目所在地</span><div class="reg-region">
           <select name="pProvince" class="pacom-select" aria-label="省级地区">${yo(Object.keys(ys),e.province,"省级地区")}</select>
           <select name="pCity" class="pacom-select" aria-label="城市" ${e.province?"":"disabled"}>${yo(ys[e.province]??[],e.city,"城市")}</select></div></div>
